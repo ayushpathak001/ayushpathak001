@@ -1,73 +1,162 @@
-\<h1 align="center">Hey 👋, I'm Ayush Pathak\</h1>
+\<div align="center">
 
-\<h3 align="center">Python Developer | Generative AI Enthusiast | Full Stack Developer\</h3>
+# Hey, I'm Ayush Pathak 👋
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=500&lines=Building+AI-Powered+Applications;Exploring+LangChain+%26+LangGraph;Python+Backend+Developer;Turning+Ideas+Into+Reality](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=20\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=500\&lines=Building+AI-Powered+Applications;Exploring+LangChain+%26+LangGraph;Python+Backend+Developer;Turning+Ideas+Into+Reality)" />
-\</p>
+### Python Developer · Generative AI Enthusiast · Problem Solver
 
-\<p align="center">
-&#x20; \<a href="[https://www.linkedin.com/in/ayush-pathak001/](https://www.linkedin.com/in/ayush-pathak001/)">\<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat\&logo=linkedin)">\</a>
-&#x20; \<a href="[https://github.com/ayushpathak001](https://github.com/ayushpathak001)">\<img src="[https://img.shields.io/badge/GitHub-Follow-black?style=flat&logo=github](https://img.shields.io/badge/GitHub-Follow-black?style=flat\&logo=github)">\</a>
-&#x20; \<a href="mailto\:ayushpathak00851\@gmail.com">\<img src="[https://img.shields.io/badge/Email-Contact-red?style=flat&logo=gmail](https://img.shields.io/badge/Email-Contact-red?style=flat\&logo=gmail)">\</a>
-&#x20; \<a href="[https://x.com/\_\_\_\_ayushh\_\_\_\_](https://x.com/____ayushh____)">\<img src="[https://img.shields.io/badge/X-Follow-black?style=flat&logo=x](https://img.shields.io/badge/X-Follow-black?style=flat\&logo=x)">\</a>
-\</p>
+Building practical software solutions with Python, Backend Development & Generative AI.
+
+\<br/>
+
+\<a href="[https://www.linkedin.com/in/ayush-pathak001/](https://www.linkedin.com/in/ayush-pathak001/)">\<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />\</a>
+\<a href="[https://github.com/ayushpathak001](https://github.com/ayushpathak001)">\<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)" />\</a>
+\<a href="[https://codolio.com/profile/ayush0001](https://codolio.com/profile/ayush0001)">\<img src="[https://img.shields.io/badge/Codolio-Profile-6C63FF?style=for-the-badge](https://img.shields.io/badge/Codolio-Profile-6C63FF?style=for-the-badge)" />\</a>
+\<a href="mailto\:ayushpathak00851\@gmail.com">\<img src="[https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />\</a>
+
+\</div>
 
 ---
+
+\<table>
+\<tr>
+\<td width="55%" valign="top">
 
 ### 👨‍💻 About Me
 
 - 🎓 BCA Student (2024–2027)
-- 💻 Focused on Python Backend & Full Stack Development.
-- 🤖 Exploring GenAI, RAG, LLMs & AI Agents.
-- 🌱 Currently learning LangGraph.
-- 🧠 Solved 600+ DSA problems.
-- 🎯 Aspiring Software Engineer building practical AI solutions.
+- 💻 Python Backend & Full Stack Development
+- 🤖 Exploring Generative AI, RAG & AI Agents
+- 🌱 Currently learning LangGraph
+- 🧠 600+ DSA problems solved
+- 🎯 Building AI-powered applications
 
-### 🛠️ Tech Stack
+\</td>
+\<td width="45%" valign="top">
 
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=python,cpp,c,js,fastapi,django,react,html,css,mongodb,postgres,mysql,docker,git,github,vscode](https://skillicons.dev/icons?i=python,cpp,c,js,fastapi,django,react,html,css,mongodb,postgres,mysql,docker,git,github,vscode)" /> \</p>
+### 🏆 Highlights
 
-**AI/GenAI:** LangChain • LangGraph • RAG • LLMs • Embeddings • AI Agents
-
-### 🚀 Featured Projects
-
-| Project                     | Description                                 |
-| --------------------------- | ------------------------------------------- |
-| 🎓 **NCET Assist**          | AI-powered college admission chatbot        |
-| 🍯 **Honey Chain**          | Smart beekeeping & honey traceability (SIH) |
-| 🤖 **RAG Chatbot**          | Context-aware AI chatbot                    |
-| 🧑‍🏫 **DSA Instructor**    | AI-powered learning assistant using Gemini  |
-| 📊 **Attendance Analytics** | FastAPI + MongoDB backend                   |
-| 📝 **Full Stack Blog**      | Full Stack blogging application             |
-
-### 🏆 Achievements
-
-- ⭐ HackerRank Problem Solving – 4 Stars
-- 🥇 600+ DSA Problems Solved
-- 🏆 GFG Coding Contest – Rank 7
+- ⭐ HackerRank – 4 Stars
+- 🥇 GFG Contest – Rank 7
+- 🚀 SIH 2026 Campus Selection
 - 🎓 GFG Campus Ambassador
 - 🌐 Google Student Ambassador
-- 🚀 SIH 2026 Campus Round Selection
-- 📚 GFG NPCI 60 Days POTD Challenge Completed
+- 📚 NPCI 60 Days POTD Challenge
 
-### 📊 GitHub Stats
+\</td>
+\</tr>
+\</table>
 
-\<p align="center">
-&#x20; \<img height="160" src="[https://github-readme-stats.vercel.app/api?username=ayushpathak001&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=ayushpathak001\&show_icons=true\&theme=tokyonight\&hide_border=true)" />
-&#x20; \<img height="160" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=ayushpathak001&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=ayushpathak001\&layout=compact\&theme=tokyonight\&hide_border=true)" />
-\</p>
+## ⚡ Tech Stack
 
-\<p align="center">
-&#x20; \<img src="[https://streak-stats.demolab.com?user=ayushpathak001&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=ayushpathak001\&theme=tokyonight\&hide_border=true)" />
-\</p>
+\<div align="center">
 
-### 🔗 Coding Profiles
+**Languages**
 
-\<p align="center">   \<a href="[https://codolio.com/profile/ayush0001](https://codolio.com/profile/ayush0001)">     \<img src="[https://img.shields.io/badge/Codolio-Coding%20Profile-blue?style=for-the-badge](https://img.shields.io/badge/Codolio-Coding%20Profile-blue?style=for-the-badge)" />   \</a> \</p>
+\<img src="[https://skillicons.dev/icons?i=python,cpp,c,js](https://skillicons.dev/icons?i=python,cpp,c,js)" />
+
+**Backend & Frontend**
+
+\<img src="[https://skillicons.dev/icons?i=fastapi,django,html,css,react](https://skillicons.dev/icons?i=fastapi,django,html,css,react)" />
+
+**Databases & Tools**
+
+\<img src="[https://skillicons.dev/icons?i=mongodb,postgres,mysql,docker,git,github,vscode](https://skillicons.dev/icons?i=mongodb,postgres,mysql,docker,git,github,vscode)" />
+
+**AI & Generative AI**
+
+`LangChain` · `LangGraph` · `RAG` · `LLMs` · `Embeddings` · `AI Agents`
+
+\</div>
 
 ---
 
-\<p align="center">   💼 Open to Python Backend, Full Stack & Generative AI Internship Opportunities. \</p>
+## 🚀 Featured Projects
 
-\<h3 align="center">💡 Building Today, Innovating Tomorrow! 🚀\</h3>
+\<table>
+\<tr>
+\<td width="50%" valign="top">
+
+### 🎓 NCET Assist
+
+AI-powered college admission assistant using RAG to answer admission-related queries.
+
+**Tech:** Python · FastAPI · LangChain · Qdrant
+
+\</td>
+\<td width="50%" valign="top">
+
+### 🍯 Honey Chain
+
+Smart beekeeping and honey traceability ecosystem developed for Smart India Hackathon.
+
+**Tech:** Django · Blockchain · IoT · AI
+
+\</td>
+\</tr>
+\<tr>
+\<td width="50%" valign="top">
+
+### 🤖 RAG Chatbot
+
+Retrieval-Augmented Generation application for context-aware AI responses.
+
+**Tech:** Python · LangChain · Qdrant
+
+\</td> \<td width="50%" valign="top">
+
+### 🧑‍🏫 DSA Instructor
+
+AI-powered learning assistant that helps students understand DSA concepts using Gemini.
+
+**Tech:** Python · Gemini API
+
+\</td>
+\</tr>
+\<tr>
+\<td width="50%" valign="top">
+
+### 📊 Attendance Analytics
+
+Backend API for attendance management and analytics.
+
+**Tech:** FastAPI · MongoDB
+
+\</td> \<td width="50%" valign="top">
+
+### 📝 Full Stack Blog
+
+A full-stack blogging application with frontend and backend functionality.
+
+**Tech:** Python · Web Development
+
+\</td>
+\</tr>
+\</table>
+
+---
+
+## 📊 GitHub Overview
+
+\<div align="center">
+
+\<img height="165" src="[https://github-readme-stats.vercel.app/api?username=ayushpathak001&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=ayushpathak001\&show_icons=true\&theme=tokyonight\&hide_border=true)" />
+
+\<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=ayushpathak001&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=ayushpathak001\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+
+\</div>
+
+---
+
+\<div align="center">
+
+### 🤝 Let's Build Something Amazing!
+
+Open to **Python Backend, Full Stack & Generative AI Internship Opportunities.**
+
+\<a href="mailto\:ayushpathak00851\@gmail.com">Let's Connect\</a>
+
+\<br/>
+
+*"Turning ideas into intelligent solutions."* 🚀
+
+\</div>
