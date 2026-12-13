@@ -5,6 +5,7 @@
 Building backend applications and exploring the world of Generative AI.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)](https://www.linkedin.com/in/ayush-pathak001/)
+[![Twitter](https://img.shields.io/badge/X-Follow-black?logo=x)](https://x.com/____ayushh____)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-black?logo=github)](https://github.com/ayushpathak001)
 [![Codolio](https://img.shields.io/badge/Codolio-Profile-purple)](https://codolio.com/profile/ayush0001)
 [![Email](https://img.shields.io/badge/Email-Contact-red?logo=gmail)](mailto:ayushpathak00851@gmail.com)
