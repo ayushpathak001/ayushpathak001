@@ -1,155 +1,73 @@
-<h1 align="center">Hey 👋, I'm Ayush Pathak</h1>
+\<h1 align="center">Hey 👋, I'm Ayush Pathak\</h1>
 
-<h3 align="center">Python Developer | Generative AI Enthusiast | Full Stack Developer</h3>
+\<h3 align="center">Python Developer | Generative AI Enthusiast | Full Stack Developer\</h3>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Python+Backend+Developer;Generative+AI+Enthusiast;Building+AI-Powered+Applications;Exploring+LangChain+%26+LangGraph;Turning+Ideas+Into+Reality" alt="Typing SVG" />
-</p>
+\<p align="center">
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=500&lines=Building+AI-Powered+Applications;Exploring+LangChain+%26+LangGraph;Python+Backend+Developer;Turning+Ideas+Into+Reality](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=20\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=500\&lines=Building+AI-Powered+Applications;Exploring+LangChain+%26+LangGraph;Python+Backend+Developer;Turning+Ideas+Into+Reality)" />
+\</p>
 
-<p align="center">
-  <a href="https://github.com/ayushpathak001">
-    <img src="https://komarev.com/ghpvc/?username=ayushpathak001&label=Profile%20Views&color=blue&style=flat" alt="Profile Views"/>
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/ayush-pathak001/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
-  </a>
-  <a href="https://github.com/ayushpathak001">
-    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
-  </a>
-  <a href="https://x.com/____ayushh____">
-    <img src="https://img.shields.io/badge/X-Follow-black?style=for-the-badge&logo=x" />
-  </a>
-  <a href="mailto:ayushpathak00851@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p>
+\<p align="center">
+&#x20; \<a href="[https://www.linkedin.com/in/ayush-pathak001/](https://www.linkedin.com/in/ayush-pathak001/)">\<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat\&logo=linkedin)">\</a>
+&#x20; \<a href="[https://github.com/ayushpathak001](https://github.com/ayushpathak001)">\<img src="[https://img.shields.io/badge/GitHub-Follow-black?style=flat&logo=github](https://img.shields.io/badge/GitHub-Follow-black?style=flat\&logo=github)">\</a>
+&#x20; \<a href="mailto\:ayushpathak00851\@gmail.com">\<img src="[https://img.shields.io/badge/Email-Contact-red?style=flat&logo=gmail](https://img.shields.io/badge/Email-Contact-red?style=flat\&logo=gmail)">\</a>
+&#x20; \<a href="[https://x.com/\_\_\_\_ayushh\_\_\_\_](https://x.com/____ayushh____)">\<img src="[https://img.shields.io/badge/X-Follow-black?style=flat&logo=x](https://img.shields.io/badge/X-Follow-black?style=flat\&logo=x)">\</a>
+\</p>
 
 ---
 
-## 🚀 About Me
+### 👨‍💻 About Me
 
-I'm **Ayush Pathak**, a BCA student (2024–2027) passionate about Software Development, Artificial Intelligence, and building practical technology solutions.
+- 🎓 BCA Student (2024–2027)
+- 💻 Focused on Python Backend & Full Stack Development.
+- 🤖 Exploring GenAI, RAG, LLMs & AI Agents.
+- 🌱 Currently learning LangGraph.
+- 🧠 Solved 600+ DSA problems.
+- 🎯 Aspiring Software Engineer building practical AI solutions.
 
-- 💻 Focused on Python Backend Development and Full Stack Development.
-- 🤖 Exploring Generative AI, RAG, LLMs, and AI Agents.
-- 🧠 Currently learning LangGraph and advanced AI workflows.
-- 🔍 Solved 600+ DSA problems across coding platforms.
-- 🛠️ Love building real-world projects and experimenting with new technologies.
-- 🎯 Aspiring Software Engineer passionate about impactful AI-powered applications.
+### 🛠️ Tech Stack
 
----
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=python,cpp,c,js,fastapi,django,react,html,css,mongodb,postgres,mysql,docker,git,github,vscode](https://skillicons.dev/icons?i=python,cpp,c,js,fastapi,django,react,html,css,mongodb,postgres,mysql,docker,git,github,vscode)" /> \</p>
 
-## 🛠️ Technical Skills
+**AI/GenAI:** LangChain • LangGraph • RAG • LLMs • Embeddings • AI Agents
 
-### Programming Languages
-<p>
-  <img src="https://skillicons.dev/icons?i=python,cpp,c,js" />
-</p>
+### 🚀 Featured Projects
 
-### Backend & Frontend Development
-<p>
-  <img src="https://skillicons.dev/icons?i=fastapi,django,html,css,react" />
-</p>
+| Project                     | Description                                 |
+| --------------------------- | ------------------------------------------- |
+| 🎓 **NCET Assist**          | AI-powered college admission chatbot        |
+| 🍯 **Honey Chain**          | Smart beekeeping & honey traceability (SIH) |
+| 🤖 **RAG Chatbot**          | Context-aware AI chatbot                    |
+| 🧑‍🏫 **DSA Instructor**    | AI-powered learning assistant using Gemini  |
+| 📊 **Attendance Analytics** | FastAPI + MongoDB backend                   |
+| 📝 **Full Stack Blog**      | Full Stack blogging application             |
 
-### AI & Generative AI
-<p>
-  <img src="https://skillicons.dev/icons?i=python" />
-</p>
+### 🏆 Achievements
 
-`LLMs` `RAG` `LangChain` `LangGraph` `AI Agents` `Prompt Engineering` `AI Chatbots` `Embeddings`
+- ⭐ HackerRank Problem Solving – 4 Stars
+- 🥇 600+ DSA Problems Solved
+- 🏆 GFG Coding Contest – Rank 7
+- 🎓 GFG Campus Ambassador
+- 🌐 Google Student Ambassador
+- 🚀 SIH 2026 Campus Round Selection
+- 📚 GFG NPCI 60 Days POTD Challenge Completed
 
-### Databases & Tools
-<p>
-  <img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,git,github,docker,vscode" />
-</p>
+### 📊 GitHub Stats
 
-**Core Concepts:** Data Structures & Algorithms, OOP, DBMS, Computer Networks, REST APIs.
+\<p align="center">
+&#x20; \<img height="160" src="[https://github-readme-stats.vercel.app/api?username=ayushpathak001&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=ayushpathak001\&show_icons=true\&theme=tokyonight\&hide_border=true)" />
+&#x20; \<img height="160" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=ayushpathak001&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=ayushpathak001\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+\</p>
 
----
+\<p align="center">
+&#x20; \<img src="[https://streak-stats.demolab.com?user=ayushpathak001&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=ayushpathak001\&theme=tokyonight\&hide_border=true)" />
+\</p>
 
-## 💡 Featured Projects
+### 🔗 Coding Profiles
 
-| Project | Description |
-|---|---|
-| 🎓 College AI Assistant | AI-powered admission assistance chatbot using RAG. |
-| 🤖 RAG-based Chatbot | Retrieval-Augmented Generation application for context-aware responses. |
-| 🧑‍🏫 DSA Instructor | AI-powered learning assistant using Google Gemini. |
-| 📝 Full Stack Blog | Full Stack blogging application. |
-| 🍯 Honey Chain | Smart beekeeping and honey traceability platform developed for SIH. |
-| 📊 Attendance Analytics API | FastAPI backend project with MongoDB. |
-
----
-
-## 🏆 Achievements & Activities
-
-- 🥇 Solved **600+ DSA problems** across coding platforms.
-- ⭐ HackerRank Problem Solving – 4 Stars.
-- 🏅 Completed GeeksforGeeks NPCI 60 Days POTD Challenge.
-- 🏆 GFG Coding Contest – Rank 7.
-- 🎓 GeeksforGeeks Campus Ambassador.
-- 🌐 Google Student Ambassador.
-- 🚀 Selected for SIH 2026 Campus Round.
+\<p align="center">   \<a href="[https://codolio.com/profile/ayush0001](https://codolio.com/profile/ayush0001)">     \<img src="[https://img.shields.io/badge/Codolio-Coding%20Profile-blue?style=for-the-badge](https://img.shields.io/badge/Codolio-Coding%20Profile-blue?style=for-the-badge)" />   \</a> \</p>
 
 ---
 
-## 📊 GitHub Statistics
+\<p align="center">   💼 Open to Python Backend, Full Stack & Generative AI Internship Opportunities. \</p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ayushpathak001&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="180" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ayushpathak001&layout=compact&theme=tokyonight&hide_border=true" height="180" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=ayushpathak001&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
-## 💻 Coding Profiles
-
-<p align="left">
-  <a href="https://codolio.com/profile/ayush0001">
-    <img src="https://img.shields.io/badge/Codolio-My%20Coding%20Profile-blue?style=for-the-badge" />
-  </a>
-  <a href="https://www.hackerrank.com/">
-    <img src="https://img.shields.io/badge/HackerRank-4%20Stars-2EC866?style=for-the-badge&logo=hackerrank" />
-  </a>
-  <a href="https://www.geeksforgeeks.org/">
-    <img src="https://img.shields.io/badge/GeeksforGeeks-Profile-green?style=for-the-badge&logo=geeksforgeeks" />
-  </a>
-</p>
-
----
-
-## 🎯 Career Interests
-
-I'm actively looking for opportunities as a:
-
-- Python Backend Developer Intern
-- FastAPI Developer
-- Full Stack Developer (Python + React)
-- Generative AI Developer Intern
-- AI Applications Developer
-
-Interested in remote internships and fresher opportunities where I can contribute to real-world projects and grow as a software engineer.
-
----
-
-## 🤝 Let's Connect!
-
-I'm always open to connecting with developers, collaborating on interesting projects, and exploring new opportunities.
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/ayush-pathak001/">LinkedIn</a> •
-  <a href="https://github.com/ayushpathak001">GitHub</a> •
-  <a href="https://codolio.com/profile/ayush0001">Codolio</a> •
-  <a href="https://x.com/____ayushh____">Twitter / X</a> •
-  <a href="mailto:ayushpathak00851@gmail.com">Email</a>
-</p>
-
-<p align="center">
-  <b>💡 "Building today, innovating tomorrow!"</b>
-</p>
+\<h3 align="center">💡 Building Today, Innovating Tomorrow! 🚀\</h3>
